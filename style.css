@@ -1,0 +1,174 @@
+/* ==========================
+   RESET & BASE
+========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(180deg, #45c7de, #eefff8);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ==========================
+   HEADER & NAV
+========================== */
+header {
+    background: crimson;
+    padding: 1rem 2rem;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* Nav links desktop */
+.nav-links {
+    display: flex;
+    gap: 0.5rem;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Hamburger button */
+.hamburger {
+    display: none;
+    font-size: 2rem;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+/* Mobile dropdown nav */
+.nav-links.mobile {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.5s ease;
+    background: rgb(214, 151, 164);
+    position: absolute;  /* dropdown below navbar */
+    top: 100%;
+    right: 0;
+    width: 200px; 
+    z-index: 10;
+}
+
+.nav-links.mobile.show {
+    max-height: 500px; /* enough to show all links */
+}
+
+.nav-links.mobile li {
+    padding: 0.8rem 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* ==========================
+   MAIN & CARD
+========================== */
+main {
+    flex: 1;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: 16px;
+    max-width: 900px;
+    width: 100%;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+/* ==========================
+   TABLES
+========================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+th, td {
+    padding: 0.8rem 1rem;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+thead {
+    background: #2563eb;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f3f4f6;
+}
+
+tr:hover {
+    background: #e0f2fe;
+}
+
+/* ==========================
+   HOBBIES & TIC TAC TOE
+========================== */
+#tic-tac-toe {
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 5px;
+    justify-content: center;
+    margin: 1rem auto;
+}
+
+.cell {
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.cell:hover {
+    background: #d1e7ff;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+footer {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
